@@ -1,0 +1,110 @@
+[Ll]ibrary/
+[Tt]emp/
+[Aa]ssets/_Recovery/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+
+.vs/
+
+.gradle/
+
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+sysinfo.txt
+
+**/TestResults*.xml
+
+
+*.apk
+*.aab
+*.unitypackage
+
+crashlytics-build.properties
+
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+[Aa]ssets/[Ss]treamingAssets/aa.meta
+[Aa]ssets/[Ss]treamingAssets/aa/*
+
+Assets/AnimeGirlIdleAnimations_free/
+Assets/AnimeGirlIdleAnimations_free.meta
+Assets/Blink/
+Assets/Blink.meta
+Assets/CityPeople_Free/
+Assets/DevilWoman/
+Assets/DevilWoman.meta
+Assets/Enviroment/
+Assets/Idle MoCap/
+Assets/Idle MoCap.meta
+Assets/Kevin Iglesias/
+Assets/Kevin Iglesias.meta
+Assets/Kiki/
+Assets/Mars Landscape 3D/
+Assets/Mountain Terrain rocks and tree/
+Assets/Pixelation/
+Assets/Sci-Fi Styled Modular Pack/
+Assets/Studio Horizon/
+Assets/Terrain Assets/
+Assets/Tiger/
+Assets/unity-chan!/
+Assets/UrsaAnimation/
+Assets/WhiteCity/
+Assets/LargeBitmaskSystem/
+Assets/3DForge/
+Assets/3DForge.meta
+Assets/AssetPacks/
+Assets/AssetPacks.meta
+Assets/BackRock-NeonCity/
+Assets/BackRock-NeonCity.meta
+Assets/CartoonLowPolyCityLite/
+Assets/CartoonLowPolyCityLite.meta
+Assets/Hill Rock Mountain Terrain/
+Assets/Hill Rock Mountain Terrain.meta
+Assets/JaneArtWork/
+Assets/JaneArtWork.meta
+Assets/Layer Lab/
+Assets/Layer Lab.meta
+Assets/Planet Earth Free/
+Assets/Planet Earth Free.meta
+Assets/russian_buildings/
+Assets/russian_buildings.meta
+Assets/Scenes/Acronym Studio - Wooden Houses Free/
+
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+.pytest_cache/
+
+node_modules/
+.npm/
+.yarn/
+
+/continuum/
+/unified-semantic-compressor/
+
+Scripts/video_storage_tool/tests/fixtures/random_test_image.jpg
